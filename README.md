@@ -56,11 +56,24 @@ Here are some of the projects I've explored and worked on:
 
 ## 🏅 Learning & Certifications
 
-- NPTEL — Threat Detection & Cyber Defense
-- NPTEL / IIT Kharagpur — Ethical Hacking
-- TryHackMe — Cybersecurity learning path and hands-on labs
-- IBM SkillsBuild — Artificial Intelligence learning
+### 🎓 NPTEL — SWAYAM
 
+- Programming in Java
+- Ethical Hacking — IIT Kharagpur
+- Threat Detection & Cyber Defense
+- Machine Learning
+- Deep Learning
+- Fundamental Concepts of Deep Learning
+
+### 🔐 Cybersecurity & Hands-on Learning
+
+- **TryHackMe** — Practical cybersecurity labs, hands-on challenges, and security learning paths.
+- **Ethical Hacking** — Knowledge of security fundamentals and ethical hacking practices.
+
+### 🤖 Artificial Intelligence & Technology
+
+- **IBM SkillsBuild** — Artificial Intelligence Learning Plan.
+- Exploring AI Agents, Agentic AI, Large Language Models (LLMs), and intelligent automation through practical learning and projects.
 I'm continuously learning through practical labs, coursework, certifications, and independent projects.
 
 ---
