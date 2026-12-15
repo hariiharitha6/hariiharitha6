@@ -85,10 +85,8 @@ I'm a B.Tech Computer Science and Engineering student passionate about building 
 
 - Programming in Java
 - Ethical Hacking — IIT Kharagpur
-- Threat Detection & Cyber Defense
-- Machine Learning
+- Machine Learning and Fundamental Concepts of Deep Learning
 - Deep Learning
-- Fundamental Concepts of Deep Learning
 
 ### 🔐 Cybersecurity & Hands-on Learning
 
