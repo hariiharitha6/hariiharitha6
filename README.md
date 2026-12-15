@@ -4,12 +4,13 @@
 
 I'm a B.Tech Computer Science and Engineering student passionate about building practical technology, exploring cybersecurity, and learning how software can solve real-world problems.
 
-- 🔐 Interested in **Cybersecurity, Ethical Hacking, and Blue Team Operations**
-- 💻 Exploring **Full-Stack Development, Android Development, and AI-powered applications**
-- 🐧 Learning and working with **Linux, Networking, Python, and Security Tools**
-- 🛠️ I enjoy building projects, participating in hackathons, and experimenting with new technologies.
-- 🎯 Currently working towards strengthening my skills in **SOC Analysis and Defensive Security**.
-
+- 🤖 Exploring **AI Agents, Agentic AI, LLM-powered applications, and intelligent automation**
+- 🔐 Interested in **Cybersecurity, Ethical Hacking, Threat Detection, and Blue Team Operations**
+- 💻 Building with **Full-Stack Development, Android Development, and modern application technologies**
+- 🧠 Experimenting with **AI-powered systems, automation workflows, and intelligent developer tools**
+- 🐧 Learning **Linux, Computer Networking, Python, and Security Tools**
+- 🚀 Passionate about building practical projects, participating in hackathons, and exploring emerging technologies.
+- 🎯 Continuously growing towards expertise in **Agentic AI Engineering and Defensive Cybersecurity**.
 ---
 
 ## 🧰 Tech Stack & Tools
