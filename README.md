@@ -43,15 +43,40 @@ I'm a B.Tech Computer Science and Engineering student passionate about building 
 
 ---
 
-## 🚀 Selected Projects
+## 🚀 Featured Projects
 
-Here are some of the projects I've explored and worked on:
+### 🤖 AI & Intelligent Applications
 
-- **[AAJ](https://github.com/hariiharitha6/AAJ)** — An offline-first Android reminder and personal accountability application.
-- **[KTU VAULT](https://github.com/hariiharitha6/KTU_VAULT)** — An academic-focused project developed around the needs of KTU students.
-- **[LocalBites](https://github.com/hariiharitha6/LocalBites)** — A food discovery and web application project.
-- **[StudyBuddy-AI](https://github.com/hariiharitha6/StudyBuddy-AI)** — An AI-focused learning project.
+- **[NOVA](https://github.com/hariiharitha6/NOVA)** — A lightweight Windows desktop overlay and intelligent launcher designed for quick, contextual access to applications and workflows. Features a floating interface, keyboard shortcuts, voice-trigger concepts, and application discovery.
 
+### 📱 Application Development
+
+- **[AAJ](https://github.com/hariiharitha6/AAJ)** — An offline-first Android personal accountability and reminder application built with Kotlin and Jetpack Compose. Focuses on reliable reminders, explicit task completion, recurring schedules, and gamified productivity.
+
+- **[KTU VAULT](https://github.com/hariiharitha6/KTU_VAULT)** — An academic resource platform designed to help KTU students access and organize learning materials.
+
+- **[LocalBites](https://github.com/hariiharitha6/LocalBites)** — A food discovery and web application focused on helping users explore food-related options.
+
+### ⚙️ Software Engineering & Automation
+
+- **Brightloop — Subscription Management System** — A hackathon project developed during HACK-ODOO, focused on subscription management and application development.
+
+- **Bulk Certificate Generator** — A certificate-generation system designed around reusable templates, structured data, and automated certificate generation.
+
+- **[MemoryVault](https://github.com/hariiharitha6/MemoryVault)** — A memory-sharing application developed using React, Node.js, Express, and MongoDB.
+
+### 💼 Internship & Open-Source Contributions
+
+- **Zendalona — Software Development, Accessibility & Quality Assurance Internship** — Worked on accessible application development and software testing across Android, Linux, and Windows. Contributed to regression testing for KITE-GNU OS, TUX Math, and TUX Type, along with application packaging for macOS.
+
+---
+
+### 🌱 Currently Exploring
+
+- Agentic AI, AI Agents, and LLM-powered applications
+- Intelligent desktop assistants and automation
+- Cybersecurity, Blue Team Operations, and Threat Detection
+- Android and Full-Stack Application Development
 ---
 
 ## 🏅 Learning & Certifications
